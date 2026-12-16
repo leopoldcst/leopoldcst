@@ -1,9 +1,9 @@
 ### Hi, I'm Léopold 👋
 
-Student developer building with AI. I make lots of small projects: quick experiments, tools and prototypes.
+I'm a student and I code a lot with AI. I like starting small projects to test an idea and see if it holds up. Most of the repos here came out of that.
 
-- 🦀 Currently building [domlite](https://github.com/leopoldcst/domlite), a browser engine for AI agents
-- 🎧 [soundSpatialization](https://github.com/leopoldcst/soundSpatialization): 3D audio on Teensy
-- 🧪 Most repos here are experiments: try an idea, ship it, move on
+Right now I'm working on [domlite](https://github.com/leopoldcst/domlite), a browser for AI agents written in Rust. I also made [soundSpatialization](https://github.com/leopoldcst/soundSpatialization), which plays 3D sound through headphones from a Teensy board.
 
-<img src="https://skillicons.dev/icons?i=rust,python,cpp,ts,js,linux" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=rust,python,cpp,ts,js,linux" />
+</p>
